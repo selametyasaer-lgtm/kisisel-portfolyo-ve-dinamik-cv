@@ -34,15 +34,6 @@ Kullanıcıların kişisel bilgilerini, eğitim durumlarını, yeteneklerini ve 
 - "mesaj-gonder.php" : İletişim formu işlemleri
 - "profil.jpg.jpeg" : Profil fotoğrafı
 
-##Kurulum##
-
-1. XAMPP programını yükleyin.
-2. Apache ve MySQL servislerini başlatın.
-3. Proje klasörünü "htdocs" içerisine kopyalayın.
-4. Gerekli veritabanını oluşturun.
-5. Veritabanı bağlantı ayarlarını yapılandırın.
-6. Tarayıcıdan "http://localhost/kisisel-portfolyo/" adresini açın.
-
 ##Geliştirici##
 
 Bilgisayar Programcılığı Öğrencisi
